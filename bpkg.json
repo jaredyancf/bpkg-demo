@@ -1,0 +1,7 @@
+{
+  "name": "bpkg-demo",
+  "version": "0.1.0",
+  "install": "install -b hsyntaujn.sh ${PREFIX:-/usr/local}/bin/hsyntaujn",
+  "scripts": [ "hsyntaujn.sh" ]
+}
+
